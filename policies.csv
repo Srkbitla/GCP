@@ -1,0 +1,6 @@
+policy_id,customer_id,policy_type,premium_amount,updated_date
+1001,101,Health,15000,2026-01-02
+1002,102,Auto,20000,2026-01-03
+1003,103,Life,30000,2026-01-04
+1004,104,Health,25000,2026-01-05
+1005,105,Auto,18000,2026-01-06

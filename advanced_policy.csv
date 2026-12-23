@@ -1,0 +1,6 @@
+﻿policy_id,customer_id,coverages,premiums,state
+1001,101,"Fire,Flood,Earthquake",65000,TS
+1002,102,"Fire,Flood",45000,KA
+1003,103,"Flood,Theft",25000,MH
+1004,104,Fire,85000,TN
+1005,105,"Fire,Theft,Flood",35000,TS
